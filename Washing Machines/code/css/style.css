@@ -1,0 +1,48 @@
+#login_modal {
+    display: none;
+    position: fixed;
+    background: white;
+    padding: 15px;
+    width: 800px;
+    max-width: 50%;
+    min-height: 22vh;
+    top: 100px;
+    left: 25%;
+    z-index: 1;
+    text-align: center;
+    font-size: 25px;
+    border: #222 10px solid;
+}
+
+#create_user_modal {
+    display: none;
+    position: fixed;
+    background: white;
+    padding: 15px;
+    width: 800px;
+    max-width: 50%;
+    min-height: 22vh;
+    top: 100px;
+    left: 25%;
+    z-index: 1;
+    text-align: center;
+    font-size: 25px;
+    border: #222 10px solid;
+}
+
+#backdrop {
+    display: none;
+    position: fixed;
+    background: rgba(128, 128, 128, 0.699);
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.close_cursor{
+    background-color: white;
+    text-align: right;
+}
+.close_cursor:hover{
+    background-color: red;
+}
